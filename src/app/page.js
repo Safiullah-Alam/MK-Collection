@@ -1,10 +1,12 @@
 import React from 'react'
 import Navbar from './components/Navbar'
+import ProductSection from './components/ProductSection'
 
 const page = () => {
   return (
     <div>
       <Navbar/>
+      <ProductSection/>
     </div>
   )
 }

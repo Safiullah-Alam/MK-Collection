@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useState } from "react";
 
 export default function Navbar() {
@@ -11,50 +12,50 @@ export default function Navbar() {
         <div className="grid grid-cols-3 items-center">
           {/* Logo */}
           <div className="flex justify-start">
-            <a href="#" className="text-xl font-semibold text-gray-800">
+            <Link href="/" className="text-xl font-semibold text-gray-800">
               MK <span className="text-blue-600">Collection</span>
-            </a>
+            </Link>
           </div>
 
           {/* Menu (center) */}
           <div className="hidden lg:flex justify-center">
             <ul className="flex items-center gap-8">
               <li>
-                <a
-                  href="#"
+                <Link
+                  href="/"
                   className="text-gray-800 hover:text-blue-600 font-medium"
                 >
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  href="/Product"
                   className="text-gray-800 hover:text-blue-600 font-medium"
                 >
                   Shop
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  href="/Contact"
                   className="text-gray-800 hover:text-blue-600 font-medium"
                 >
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
 
           {/* Social Links (right) */}
           <div className="hidden lg:flex justify-end gap-4">
-            <a href="#" className="text-gray-700 hover:text-blue-600">
+            <a href="#" onClick={()=>{alert("Link will be Available Soon")}} className="text-gray-700 hover:text-blue-600">
               <i className="fab fa-facebook"></i>
             </a>
-            <a href="#" className="text-gray-700 hover:text-pink-600">
+            <a href="#" onClick={()=>{alert("Link will be Available Soon")}} className="text-gray-700 hover:text-pink-600">
               <i className="fab fa-instagram"></i>
             </a>
-            <a href="#" className="text-gray-700 hover:text-green-600">
+            <a href="https://wa.me/923212188455" target="_blank" className="text-gray-700 hover:text-green-600">
               <i className="fab fa-whatsapp"></i>
             </a>
           </div>
@@ -92,7 +93,7 @@ export default function Navbar() {
         <div className="lg:hidden border-t border-gray-200 bg-gray-50">
           <ul className="flex flex-col items-center gap-3 py-3">
             <li>
-              <a href="#" className="text-gray-800 hover:text-blue-600 font-medium">
+              <a href="" className="text-gray-800 hover:text-blue-600 font-medium">
                 Home
               </a>
             </li>
@@ -107,13 +108,13 @@ export default function Navbar() {
               </a>
             </li>
             <li className="flex gap-4 pt-2">
-              <a href="#" className="text-gray-700 hover:text-blue-600">
+              <a href="#" onClick={()=>{alert("Link will be Available Soon")}} className="text-gray-700 hover:text-blue-600">
                 <i className="fab fa-facebook"></i>
               </a>
-              <a href="#" className="text-gray-700 hover:text-pink-600">
+              <a href="#" onClick={()=>{alert("Link will be Available Soon")}} className="text-gray-700 hover:text-pink-600">
                 <i className="fab fa-instagram"></i>
               </a>
-              <a href="#" className="text-gray-700 hover:text-green-600">
+              <a href="https://wa.me/923212188455" target="_blank" className="text-gray-700 hover:text-green-600">
                 <i className="fab fa-whatsapp"></i>
               </a>
             </li>
